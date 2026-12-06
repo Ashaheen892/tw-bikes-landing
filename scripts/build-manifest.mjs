@@ -159,6 +159,19 @@ const components = [
     ],
   },
   {
+    title: "محطات الطريق (ريلز)",
+    icon: "sicon-image",
+    name: "bike-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["على الطريق", "On the road"], title: ["مقاطع من مشاويرنا", "Clips from our rides"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/5920993/5920993-sd_540_960_25fps.mp4", "https://images.pexels.com/videos/5920993/pexels-photo-5920993.jpeg?auto=compress&cs=tinysrgb&w=600", ["الانطلاق", "The start"], ["صباح الجمعة", "Friday morning"], ["التضاريس", "Terrain"], "#terrain"],
+        ["https://videos.pexels.com/video-files/8992656/8992656-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/8992656/pexels-photo-8992656.jpeg?auto=compress&cs=tinysrgb&w=600", ["الصعود", "The climb"], ["طريق الجبل", "Mountain road"], ["الدراجات", "Bikes"], "#bikes"],
+        ["https://videos.pexels.com/video-files/18151074/18151074-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/18151074/pexels-photo-18151074.jpeg?auto=compress&cs=tinysrgb&w=600", ["المدينة", "The city"], ["مشوار الدوام", "Commute"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/19926259/19926259-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/19926259/pexels-photo-19926259.jpeg?auto=compress&cs=tinysrgb&w=600", ["الورشة", "The workshop"], ["ضبط القير", "Gear tuning"], ["الصيانة", "Service"], "#service"],
+      ] }),
+  },
+  {
     title: "أسئلة الدراجات",
     icon: "sicon-help",
     name: "bike-faq",
@@ -226,6 +239,13 @@ const components = [
     }),
   },
   {
+    title: "رقم السباق (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "bike-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["رقم المتسابق", "Race number"], title: ["خصم على أول دراجة", "Off your first bike"], text: ["سجّل بالكود واحصل على خوذة بنصف السعر مع الدراجة.", "Use the code and get a half-price helmet with the bike."], percent: ["١٠٪", "10%"], code: "RIDE10", note: ["على الدراجات فوق ١٠٠٠ ر.س.", "On bikes over SAR 1,000."], button: ["اختر دراجتك", "Choose your bike"], image: IMG.m }),
+  },
+  {
     title: "فوتر المسار",
     icon: "sicon-store",
     name: "route-footer",
@@ -242,26 +262,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن دراجة", "Hello, I have a question about a bike"],
       waBg: "#ff5a1f", waInk: "#ffffff", topBg: "#ffd23f", topInk: "#16181d",
     }),
-  },
-  {
-    title: "محطات الطريق (ريلز)",
-    icon: "sicon-image",
-    name: "bike-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["على الطريق", "On the road"], title: ["مقاطع من مشاويرنا", "Clips from our rides"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/5920993/5920993-sd_540_960_25fps.mp4", "https://images.pexels.com/videos/5920993/pexels-photo-5920993.jpeg?auto=compress&cs=tinysrgb&w=600", ["الانطلاق", "The start"], ["صباح الجمعة", "Friday morning"], ["التضاريس", "Terrain"], "#terrain"],
-        ["https://videos.pexels.com/video-files/8992656/8992656-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/8992656/pexels-photo-8992656.jpeg?auto=compress&cs=tinysrgb&w=600", ["الصعود", "The climb"], ["طريق الجبل", "Mountain road"], ["الدراجات", "Bikes"], "#bikes"],
-        ["https://videos.pexels.com/video-files/18151074/18151074-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/18151074/pexels-photo-18151074.jpeg?auto=compress&cs=tinysrgb&w=600", ["المدينة", "The city"], ["مشوار الدوام", "Commute"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/19926259/19926259-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/19926259/pexels-photo-19926259.jpeg?auto=compress&cs=tinysrgb&w=600", ["الورشة", "The workshop"], ["ضبط القير", "Gear tuning"], ["الصيانة", "Service"], "#service"],
-      ] }),
-  },
-  {
-    title: "رقم السباق (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "bike-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["رقم المتسابق", "Race number"], title: ["خصم على أول دراجة", "Off your first bike"], text: ["سجّل بالكود واحصل على خوذة بنصف السعر مع الدراجة.", "Use the code and get a half-price helmet with the bike."], percent: ["١٠٪", "10%"], code: "RIDE10", note: ["على الدراجات فوق ١٠٠٠ ر.س.", "On bikes over SAR 1,000."], button: ["اختر دراجتك", "Choose your bike"], image: IMG.m }),
   },
 ];
 
