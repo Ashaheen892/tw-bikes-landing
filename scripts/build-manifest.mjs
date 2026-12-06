@@ -273,7 +273,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-bikes-landing",
-  name: { ar: "مجموعة الدراجات", en: "Bicycles" },
+  name: { ar: "مجموعة الدراجات", en: "Saji Bicycles" },
   description: {
     ar: "صفحتا هبوط لمتاجر الدراجات. دوّاسة تعرض الدراجة حسب التضاريس وحاسبة المقاس والتوفير ورف المنتجات وباقات الصيانة، ومسار تختصر الطريق إلى المنتجات والمقاس والآراء.",
     en: "Two landing pages for bike stores. Dawwasa picks the bike by terrain, sizes the frame, shows commute savings, a product rack and service plans. Masar goes straight to products, sizing and reviews.",
