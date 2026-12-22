@@ -3304,20 +3304,20 @@
         {
             "id": "1e540da4-637e-4468-b1dc-9f55e70848c7",
             "path": "templates.dawwasa",
-            "category_id": "",
+            "category_id": 287586442,
             "primary_color": "#ff5a1f",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/a5ldwizaoet5/dawwasa"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/a5ldwizaoet5/dawwasa",
+            "is_default": true
         },
         {
             "id": "d587d7a0-e0ee-41ff-aaaa-1aeb8cd28100",
             "path": "templates.masar",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#1f7a5a",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/a5ldwizaoet5/masar"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/a5ldwizaoet5/masar",
+            "is_default": false
         }
     ]
 }
