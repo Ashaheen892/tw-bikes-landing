@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(5807638, 1300),
@@ -10,23 +10,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس الشريط المائل",
-    icon: "sicon-store",
-    name: "bike-bar",
-    props: { "min-height": "90px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 136×104 بكسل. تظهر بحجم ٣٤×٢٦ بكسل.",
-      bars: [
-        ["دراجات مجمّعة وجاهزة للركوب", "Bikes assembled and ready to ride", "image", "", IMG.thumb, "right"],
-        ["أول صيانة مجانية", "First service free", "icon", "sicon-settings", "", "still"],
-        ["تقسيط بدون فوائد", "Interest-free instalments", "icon", "sicon-wallet", "", "right"],
-      ],
-      brand: ["دوّاسة", "Dawwasa"], mark: ["دراجات ومعدات", "bikes & gear"],
-      links: [[["التضاريس", "Terrain"], "#terrain"], [["المقاس", "Size"], "#size"], [["الدراجات", "Bikes"], "#bikes"], [["الصيانة", "Service"], "#service"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط ريم كوفي فن للعناوين وتجوال للنص.",
-    }),
-  },
   {
     title: "واجهة الانطلاق",
     icon: "sicon-image",
@@ -166,7 +149,7 @@ const components = [
     fields: reelsFields({ kicker: ["على الطريق", "On the road"], title: ["مقاطع من مشاويرنا", "Clips from our rides"], text: ["", ""],
       items: [
         ["https://videos.pexels.com/video-files/5920993/5920993-sd_540_960_25fps.mp4", "https://images.pexels.com/videos/5920993/pexels-photo-5920993.jpeg?auto=compress&cs=tinysrgb&w=600", ["الانطلاق", "The start"], ["صباح الجمعة", "Friday morning"], ["التضاريس", "Terrain"], "#terrain"],
-        ["https://videos.pexels.com/video-files/8992656/8992656-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/8992656/pexels-photo-8992656.jpeg?auto=compress&cs=tinysrgb&w=600", ["الصعود", "The climb"], ["طريق الجبل", "Mountain road"], ["الدراجات", "Bikes"], "#bikes"],
+        ["https://videos.pexels.com/video-files/8992656/8992656-sd_540_960_30fps.mp4", "https://images.pexels.com/photos/5807638/pexels-photo-5807638.jpeg?auto=compress&cs=tinysrgb&w=1300", ["الصعود", "The climb"], ["طريق الجبل", "Mountain road"], ["الدراجات", "Bikes"], "#bikes"],
         ["https://videos.pexels.com/video-files/18151074/18151074-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/18151074/pexels-photo-18151074.jpeg?auto=compress&cs=tinysrgb&w=600", ["المدينة", "The city"], ["مشوار الدوام", "Commute"], ["", ""], ""],
         ["https://videos.pexels.com/video-files/19926259/19926259-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/19926259/pexels-photo-19926259.jpeg?auto=compress&cs=tinysrgb&w=600", ["الورشة", "The workshop"], ["ضبط القير", "Gear tuning"], ["الصيانة", "Service"], "#service"],
       ] }),
@@ -245,30 +228,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["رقم المتسابق", "Race number"], title: ["خصم على أول دراجة", "Off your first bike"], text: ["سجّل بالكود واحصل على خوذة بنصف السعر مع الدراجة.", "Use the code and get a half-price helmet with the bike."], percent: ["١٠٪", "10%"], code: "RIDE10", note: ["على الدراجات فوق ١٠٠٠ ر.س.", "On bikes over SAR 1,000."], button: ["اختر دراجتك", "Choose your bike"], image: IMG.m }),
   },
-  {
-    title: "فوتر المسار",
-    icon: "sicon-store",
-    name: "route-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["أول صيانة مجانية — تقسيط بدون فوائد", "First service free — interest-free instalments"],
-      brand: ["دوّاسة", "Dawwasa"], mark: ["نقطة الانطلاق", "Start line"],
-      about: ["متجر سعودي للدراجات والمعدات، نجمع ونضبط كل دراجة قبل شحنها.", "A Saudi bike and gear store. We assemble and tune every bike before it ships."],
-      payBg: "#ffffff", payInk: "#16181d", payAccent: "#ff5a1f",
-      col1Title: ["المحطة ١", "Stop 1"],
-      col1: [[["الدراجات", "Bikes"], "#bikes"], [["التضاريس", "Terrain"], "#terrain"], [["المقاس", "Size"], "#size"]],
-      col2: [[["الصيانة", "Service"], "#service"], [["الأسئلة", "Questions"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ دوّاسة. جميع الحقوق محفوظة.", "© 2026 Dawwasa. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن دراجة", "Hello, I have a question about a bike"],
-      waBg: "#ff5a1f", waInk: "#ffffff", topBg: "#ffd23f", topInk: "#16181d",
-    }),
-  },
 ];
 
-const tail = ["bike-odometer", "bike-workshops", "bike-crew", "bike-pit", "bike-offer", "route-footer"];
+const tail = ["bike-odometer", "bike-workshops", "bike-crew", "bike-pit", "bike-offer"];
 const templates = [
-  { name: "dawwasa", is_default: true, primary_color: "#ff5a1f", order: ["bike-bar", "ride-hero", "terrain-pick", "frame-sizer", "commute-saver", "bike-rack", "tune-plans", "rider-log", "bike-reels", "bike-faq", ...tail] },
-  { name: "masar", is_default: false, primary_color: "#1f7a5a", order: ["bike-bar", "ride-hero", "bike-rack", "frame-sizer", "rider-log", "bike-reels", "bike-faq", ...tail] },
+  { name: "dawwasa", is_default: true, primary_color: "#ff5a1f", order: ["ride-hero", "terrain-pick", "frame-sizer", "commute-saver", "bike-rack", "tune-plans", "rider-log", "bike-reels", "bike-faq", ...tail] },
+  { name: "masar", is_default: false, primary_color: "#1f7a5a", order: ["ride-hero", "bike-rack", "frame-sizer", "rider-log", "bike-reels", "bike-faq", ...tail] },
 ];
 
 writeBundle({

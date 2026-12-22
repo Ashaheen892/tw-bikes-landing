@@ -84,9 +84,6 @@ export const baseCss = `
 html[data-lp-editing="0"] .bc-empty, html[data-lp-editing="0"] .bc-hint { display: none !important; }
 .bc-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.bc-host) { background: #f4f3ef; }
-html.bc-mode-light { ${LIGHT} }
-html.bc-mode-dark { ${DARK} }
-html.bc-mode-dark body:has(.bc-host) { background: #0f1013; }
 .component-card:has(> .bc-host:not(:empty)) { min-height: 0; }
 .bc-root {
   ${LIGHT}
@@ -95,13 +92,8 @@ html.bc-mode-dark body:has(.bc-host) { background: #0f1013; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--bc-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.bc-kit-font .bc-root { --display:'Reem Kufi Fun', sans-serif; --sans:'Tajawal', system-ui, sans-serif; font-family: var(--sans); }
 .bc-root.bc-light { ${LIGHT} }
-.bc-root.bc-dark, html.bc-mode-dark .bc-root.bc-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.bc-mode-light) body:has(.bc-host) { background: #0f1013; }
-  html:not(.bc-mode-light) .bc-root.bc-auto { ${DARK} }
-}
+.bc-root.bc-dark { ${DARK} }
 .bc-root *, .bc-root *::before, .bc-root *::after { box-sizing: border-box; }
 .bc-root img { max-width: 100%; display: block; }
 .bc-root :where(a) { color: inherit; text-decoration: none; }
